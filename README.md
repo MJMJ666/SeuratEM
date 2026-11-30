@@ -3,7 +3,7 @@
 <!-- SEURATEM_LATEST_RELEASE_START -->
 **[Download the latest SeuratEM release](https://github.com/MJMJ666/SeuratEM/releases/latest)**
 
-Current release: **v1.1.18**. Review tested resolutions from the Run window’s action grid and run HTO-only preprocessing directly. The updated Word manual shows the current workflows and controls.
+Current release: **v1.1.21**. **Run Batch Correction** starts selected for RNA analyses with complete assignments to at least two batch groups. **Delete This Run** selects **Also delete saved run files from disk** when available.
 <!-- SEURATEM_LATEST_RELEASE_END -->
 
 
@@ -34,6 +34,6 @@ Select a population in SeqGeq, open SeuratEM from the **Plugins** menu, and choo
 
 ## Documentation and support
 
-- [SeuratEM Practical User Manual v53 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.1.18/SeuratEM_Practical_User_Manual_v53.docx) walks through installation, UNION, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
+- [SeuratEM Practical User Manual v54 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.1.21/SeuratEM_Practical_User_Manual_v54.docx) walks through installation, UNION, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
 - The **SeuratEM User Support Handoff** is the starting point for troubleshooting. Include the plug-in version, the window and action, any exact error message, and the saved diagnostics ZIP when available.
 - The **SeuratEM Development Audit** contains implementation, build, and validation records for developers.
