@@ -3,7 +3,7 @@
 <!-- SEURATEM_LATEST_RELEASE_START -->
 **[Download the latest SeuratEM release](https://github.com/MJMJ666/SeuratEM/releases/latest)**
 
-Current release: **v1.1.21**. **Run Batch Correction** starts selected for RNA analyses with complete assignments to at least two batch groups. **Delete This Run** selects **Also delete saved run files from disk** when available.
+Current release: **v1.2.3**. **Antibody Background Correction** has a dedicated Stage 1 tab for reviewing the panel and applying controls.
 <!-- SEURATEM_LATEST_RELEASE_END -->
 
 
@@ -18,6 +18,7 @@ For paired pseudobulk differential expression between two SeqGeq populations, se
 - Combine compatible source files with multi-file UNION and track sample and cell identities with SampleKey and CellUID.
 - Cluster cells, visualize the results, and run marker analysis or gene-set scoring.
 - Test clustering resolutions, compare saved results, and reopen or import supported saved runs.
+- Apply shared or per-antibody background controls through manual assignments or an imported control map.
 - Export an Analysis Package for downstream work.
 
 **[Download the latest SeuratEM release](https://github.com/MJMJ666/SeuratEM/releases/latest)**
@@ -34,6 +35,7 @@ Select a population in SeqGeq, open SeuratEM from the **Plugins** menu, and choo
 
 ## Documentation and support
 
-- [SeuratEM Practical User Manual v54 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.1.21/SeuratEM_Practical_User_Manual_v54.docx) walks through installation, UNION, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
+- [SeuratEM Practical User Manual v56 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.3/SeuratEM_Practical_User_Manual_v56.docx) walks through installation, UNION, antibody background correction, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
+- [SeuratEM Compared with Seurat Classic (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.3/SeuratEM_and_Seurat_Classic_Comparison.docx) summarizes the differences between the SeqGeq plugins.
 - The **SeuratEM User Support Handoff** is the starting point for troubleshooting. Include the plug-in version, the window and action, any exact error message, and the saved diagnostics ZIP when available.
 - The **SeuratEM Development Audit** contains implementation, build, and validation records for developers.
