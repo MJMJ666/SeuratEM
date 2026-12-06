@@ -35,7 +35,7 @@ Select a population in SeqGeq, open SeuratEM from the **Plugins** menu, and choo
 
 ## Documentation and support
 
-- [SeuratEM Practical User Manual v59 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.3/SeuratEM_Practical_User_Manual_v59.docx) walks through installation, UNION, antibody background correction, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
+- [SeuratEM Practical User Manual v60 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.3/SeuratEM_Practical_User_Manual_v60.docx) walks through installation, UNION, antibody background correction, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
 - [SeuratEM Compared with Seurat Classic (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.3/SeuratEM_and_Seurat_Classic_Comparison.docx) summarizes the differences between the SeqGeq plugins.
 - The **SeuratEM User Support Handoff** is the starting point for troubleshooting. Include the plug-in version, the window and action, any exact error message, and the saved diagnostics ZIP when available.
 - The **SeuratEM Development Audit** contains implementation, build, and validation records for developers.
