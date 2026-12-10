@@ -3,7 +3,7 @@
 <!-- SEURATEM_LATEST_RELEASE_START -->
 **[Download the latest SeuratEM release](https://github.com/MJMJ666/SeuratEM/releases/latest)**
 
-Current release: **v1.2.11**, with Practical User Manual **v63**. Create Sample Populations without running Seurat; verified SampleID/SampleKey discovery supports both CSV orientations and older zero-based IDs. Sample-name recovery and compact dialogs are included.
+Current release: **v1.2.11**, with Practical User Manual **v63b**. Create Sample Populations without running Seurat; verified SampleID/SampleKey discovery supports both CSV orientations and older zero-based IDs. Sample-name recovery and compact dialogs are included.
 <!-- SEURATEM_LATEST_RELEASE_END -->
 
 
@@ -36,7 +36,7 @@ Select a population in SeqGeq, open SeuratEM from the **Plugins** menu, and choo
 
 ## Documentation and support
 
-- [SeuratEM Practical User Manual v63 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.11/SeuratEM_Practical_User_Manual_v63.docx) walks through installation, UNION, antibody background correction, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
+- [SeuratEM Practical User Manual v63b (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.11/SeuratEM_Practical_User_Manual_v63b.docx) walks through installation, UNION, antibody background correction, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
 - [SeuratEM Compared with Seurat Classic (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.11/SeuratEM_and_Seurat_Classic_Comparison.docx) summarizes the differences between the SeqGeq plugins.
 - The **SeuratEM User Support Handoff** is the starting point for troubleshooting. Include the plug-in version, the window and action, any exact error message, and the saved diagnostics ZIP when available.
 - The **SeuratEM Development Audit** contains implementation, build, and validation records for developers.
