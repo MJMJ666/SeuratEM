@@ -3,7 +3,7 @@
 <!-- SEURATEM_LATEST_RELEASE_START -->
 **[Download the latest SeuratEM release](https://github.com/MJMJ666/SeuratEM/releases/latest)**
 
-Current release: **v1.2.11**, with Practical User Manual **v63b**. Create Sample Populations without running Seurat; verified SampleID/SampleKey discovery supports both CSV orientations and older zero-based IDs. Sample-name recovery and compact dialogs are included.
+Current release: **v1.2.13**, with Practical User Manual **v64**. Parent workspace provenance is prominent across run and comparison windows; the Saved Runs browser identifies workspace and run type, and new resolution sweeps return all successfully computed requested solutions automatically.
 <!-- SEURATEM_LATEST_RELEASE_END -->
 
 
@@ -36,10 +36,10 @@ Select a population in SeqGeq, open SeuratEM from the **Plugins** menu, and choo
 
 ## Documentation and support
 
-- [SeuratEM Practical User Manual v63b (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.11/SeuratEM_Practical_User_Manual_v63b.docx) walks through installation, UNION, antibody background correction, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
-- [SeuratEM Compared with Seurat Classic (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.11/SeuratEM_and_Seurat_Classic_Comparison.docx) summarizes the differences between the SeqGeq plugins.
+- [SeuratEM Practical User Manual v64 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.13/SeuratEM_Practical_User_Manual_v64.docx) walks through installation, UNION, antibody background correction, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
+- [SeuratEM Compared with Seurat Classic (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.13/SeuratEM_and_Seurat_Classic_Comparison.docx) summarizes the differences between the SeqGeq plugins.
 - The **SeuratEM User Support Handoff** is the starting point for troubleshooting. Include the plug-in version, the window and action, any exact error message, and the saved diagnostics ZIP when available.
 - The **SeuratEM Development Audit** contains implementation, build, and validation records for developers.
-- [SeuratEM and DigDEGs Analytical Methods Reference, revision 78 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.11/SeuratEM_DigDEGs_Analytical_Methods_Reference_v1_2_11e.docx) and [Markdown reference](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.11/SeuratEM_Analytical_Methods_Technical_Reference_v1_2_11.md) describe the implementation.
+- [SeuratEM and DigDEGs Analytical Methods Reference, revision 79 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.13/SeuratEM_DigDEGs_Analytical_Methods_Reference_v1_2_11e.docx) and [Markdown reference](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.13/SeuratEM_Analytical_Methods_Technical_Reference_v1_2_11.md) describe the implementation.
 
-**Plugin source code:** The complete plugin implementation and build materials are provided in the [Development Audit](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.11/SeuratEM_v1.2.11_Development_Audit.zip). GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain only the tagged repository's README, not the plugin implementation.
+**Plugin source code:** The complete plugin implementation and build materials are provided in the [Development Audit](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.13/SeuratEM_v1.2.13_Development_Audit.zip). GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain only the tagged repository's README, not the plugin implementation.
