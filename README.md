@@ -3,7 +3,7 @@
 <!-- SEURATEM_LATEST_RELEASE_START -->
 **[Download the latest SeuratEM release](https://github.com/MJMJ666/SeuratEM/releases/latest)**
 
-Current release: **v1.2.14**, with Practical User Manual **v64**. Resolution-sweep page 1 reports inherited normalization, batch correction and effective RNA correction.
+Current release: **v1.2.17**, with Practical User Manual **v65**. Named gene sets can be added to RNA inclusion/exclusion lists; run reports and Analysis Packages preserve corrected feature-policy and identity provenance. The earlier resolution-sweep summary improvements are retained.
 <!-- SEURATEM_LATEST_RELEASE_END -->
 
 
@@ -18,6 +18,7 @@ For paired pseudobulk differential expression between two SeqGeq populations, se
 - Combine compatible source files with multi-file UNION and track sample and cell identities with SampleKey and CellUID.
 - Create named sample populations from a UNION without running Seurat, using verified sample identities.
 - Cluster cells, visualize the results, and run marker analysis or gene-set scoring.
+- Add named gene sets to RNA inclusion/exclusion lists with a match summary before applying them.
 - Test clustering resolutions, compare saved results, and reopen or import supported saved runs.
 - Apply shared or per-antibody background controls through manual assignments or an imported control map.
 - Export an Analysis Package for downstream work.
@@ -36,10 +37,10 @@ Select a population in SeqGeq, open SeuratEM from the **Plugins** menu, and choo
 
 ## Documentation and support
 
-- [SeuratEM Practical User Manual v64 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.14/SeuratEM_Practical_User_Manual_v64.docx) walks through installation, UNION, antibody background correction, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
-- [SeuratEM Compared with Seurat Classic (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.14/SeuratEM_and_Seurat_Classic_Comparison.docx) summarizes the differences between the SeqGeq plugins.
-- The [SeuratEM User Support Handoff](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.14/SeuratEM_v1.2.14_User_Support_Handoff.zip) is the starting point for troubleshooting. Include the plug-in version, the window and action, any exact error message, and the saved diagnostics ZIP when available.
-- The **SeuratEM Development Audit** contains implementation, build, and validation records for developers.
-- [SeuratEM and DigDEGs Analytical Methods Reference, revision 79 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.14/SeuratEM_DigDEGs_Analytical_Methods_Reference_v1_2_11e.docx) and [Markdown reference](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.14/SeuratEM_Analytical_Methods_Technical_Reference_v1_2_11.md) describe the implementation.
+- [SeuratEM Practical User Manual v65 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.17/SeuratEM_Practical_User_Manual_v65.docx) walks through installation, UNION, antibody background correction, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
+- [SeuratEM Compared with Seurat Classic (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.17/SeuratEM_and_Seurat_Classic_Comparison.docx) summarizes the differences between the SeqGeq plugins.
+- The [SeuratEM User Support Handoff](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.17/SeuratEM_v1.2.17_User_Support_Handoff.zip) is the starting point for troubleshooting. Include the plug-in version, the window and action, any exact error message, and the saved diagnostics ZIP when available.
+- The **SeuratEM Development Audit** contains pinned implementation, build inputs, checksums and regression evidence for maintainers. Use the practical manual and User Support Handoff for ordinary operation.
+- [SeuratEM and DigDEGs Analytical Methods Reference, revision 80 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.17/SeuratEM_DigDEGs_Analytical_Methods_Reference_v1_2_17.docx) and [Markdown reference](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.17/SeuratEM_Analytical_Methods_Technical_Reference_v1_2_17.md) describe the implementation.
 
-**Plugin source code:** The complete plugin implementation and build materials are provided in the [Development Audit](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.14/SeuratEM_v1.2.14_Development_Audit.zip). GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain only the tagged repository's README, not the plugin implementation.
+**Plugin source code:** The complete plugin implementation and build materials are provided in the [Development Audit](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.17/SeuratEM_v1.2.17_Development_Audit.zip). GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain only the tagged repository's README, not the plugin implementation.
