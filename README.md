@@ -3,7 +3,8 @@
 <!-- SEURATEM_LATEST_RELEASE_START -->
 **[Download the latest SeuratEM release](https://github.com/MJMJ666/SeuratEM/releases/latest)**
 
-Current release: **v1.2.17**, with Practical User Manual **v65**. Named gene sets can be added to RNA inclusion/exclusion lists; run reports and Analysis Packages preserve corrected feature-policy and identity provenance. The earlier resolution-sweep summary improvements are retained.
+Current release: **v1.2.17**, with Practical User Manual **v66**. Named gene sets can be added to RNA inclusion/exclusion lists; run reports and Analysis Packages preserve corrected feature-policy and identity provenance. The earlier resolution-sweep summary improvements are retained.
+The current User Support Handoff contains only current user documentation; superseded documentation is retained in the Development Audit.
 <!-- SEURATEM_LATEST_RELEASE_END -->
 
 
@@ -37,7 +38,7 @@ Select a population in SeqGeq, open SeuratEM from the **Plugins** menu, and choo
 
 ## Documentation and support
 
-- [SeuratEM Practical User Manual v65 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.17/SeuratEM_Practical_User_Manual_v65.docx) walks through installation, UNION, antibody background correction, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
+- [SeuratEM Practical User Manual v66 (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.17/SeuratEM_Practical_User_Manual_v66.docx) walks through installation, UNION, antibody background correction, analysis, scoring, and saved runs. Older screenshots and run records may retain earlier version labels.
 - [SeuratEM Compared with Seurat Classic (Word)](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.17/SeuratEM_and_Seurat_Classic_Comparison.docx) summarizes the differences between the SeqGeq plugins.
 - The [SeuratEM User Support Handoff](https://github.com/MJMJ666/SeuratEM/releases/download/v1.2.17/SeuratEM_v1.2.17_User_Support_Handoff.zip) is the starting point for troubleshooting. Include the plug-in version, the window and action, any exact error message, and the saved diagnostics ZIP when available.
 - The **SeuratEM Development Audit** contains pinned implementation, build inputs, checksums and regression evidence for maintainers. Use the practical manual and User Support Handoff for ordinary operation.
